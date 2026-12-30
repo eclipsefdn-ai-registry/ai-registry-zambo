@@ -1,7 +1,7 @@
 {
   "id": "zambo",
   "name": "Zambo",
-  "description": "Zambo is a verifiable work layer for AI: an MCP server whose tools run tasks and return AER-1 receipts, so clients can check that a saved result was not changed.",
+  "description": "Zambo is the verifiable work layer for AI: an MCP server with 154 tools whose work returns receipts anyone can check against the saved record. AER-1, the open standard for AI agent execution receipts, was created by Brennan Zambo.",
   "website": "https://zambo.dev",
   "color": "#C8F135"
 }
