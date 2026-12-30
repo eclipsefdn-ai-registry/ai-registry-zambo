@@ -1,0 +1,11 @@
+{
+  "serverId": "dev.zambo/zambo",
+  "date": "2026-12-30",
+  "version": "4.1.6",
+  "config": {
+    "type": "streamable-http",
+    "url": "https://zambo.dev/mcp",
+    "notes": "No API key or account is needed to connect: the endpoint serves its default tool set anonymously. See zambo.dev for the full catalog, trials and passes."
+  },
+  "selfPublished": true
+}
